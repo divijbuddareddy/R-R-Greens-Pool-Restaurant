@@ -1,0 +1,1603 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>R R Greens Pool & Restaurant</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700;800&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+:root{
+
+--lagoon:#0F4C5C;
+--ocean:#1B6CA8;
+--palm:#2D6A4F;
+--sand:#D4A373;
+--white:#F8F5F0;
+--dark:#0A2230;
+
+}
+
+body{
+
+font-family:'Montserrat',sans-serif;
+background:#f8fafc;
+overflow-x:hidden;
+
+}
+
+/* NAVBAR */
+
+nav{
+
+position:fixed;
+top:0;
+left:0;
+width:100%;
+
+padding:22px 8%;
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+
+background:rgba(255,255,255,.88);
+
+backdrop-filter:blur(18px);
+
+z-index:9999;
+
+}
+
+.logo{
+
+font-family:'Playfair Display',serif;
+font-size:2rem;
+font-weight:800;
+
+color:var(--lagoon);
+
+}
+
+nav ul{
+
+display:flex;
+list-style:none;
+gap:35px;
+
+}
+
+nav a{
+
+text-decoration:none;
+color:#333;
+font-weight:600;
+
+}
+
+/* HERO */
+
+.hero{
+
+height:100vh;
+
+position:relative;
+
+display:flex;
+align-items:center;
+
+padding:0 8%;
+
+overflow:hidden;
+
+}
+
+.hero::before{
+
+content:'';
+
+position:absolute;
+inset:0;
+
+background:
+
+linear-gradient(
+90deg,
+rgba(10,34,48,.92),
+rgba(10,34,48,.35)
+),
+
+url('https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=2200&q=80');
+
+background-size:cover;
+background-position:center;
+
+}
+
+/* WATER EFFECT */
+
+.water-wave{
+
+position:absolute;
+bottom:0;
+left:0;
+width:100%;
+height:180px;
+
+background:
+
+linear-gradient(
+180deg,
+transparent,
+rgba(27,108,168,.45)
+);
+
+z-index:2;
+
+}
+
+/* FLOATING CIRCLES */
+
+.bubble{
+
+position:absolute;
+border-radius:50%;
+
+background:rgba(255,255,255,.12);
+
+animation:float 8s infinite;
+
+}
+
+.b1{
+width:140px;
+height:140px;
+top:18%;
+right:10%;
+}
+
+.b2{
+width:90px;
+height:90px;
+bottom:25%;
+right:25%;
+}
+
+.b3{
+width:60px;
+height:60px;
+top:25%;
+left:8%;
+}
+
+@keyframes float{
+
+50%{
+transform:translateY(-25px);
+}
+
+}
+
+/* CONTENT */
+
+.hero-content{
+
+position:relative;
+z-index:5;
+
+max-width:850px;
+
+}
+
+.tag{
+
+display:inline-block;
+
+padding:12px 22px;
+
+border-radius:50px;
+
+background:rgba(212,163,115,.18);
+
+border:1px solid rgba(212,163,115,.35);
+
+color:white;
+
+margin-bottom:25px;
+
+}
+
+.hero h1{
+
+font-family:'Playfair Display',serif;
+
+font-size:6.5rem;
+
+line-height:.95;
+
+color:white;
+
+margin-bottom:25px;
+
+}
+
+.hero h1 span{
+
+color:var(--sand);
+
+}
+
+.hero p{
+
+max-width:700px;
+
+line-height:2;
+
+color:#f2f2f2;
+
+margin-bottom:35px;
+
+}
+
+.hero-buttons{
+
+display:flex;
+gap:20px;
+flex-wrap:wrap;
+
+}
+
+.btn-primary{
+
+padding:18px 45px;
+
+background:var(--sand);
+
+color:#222;
+
+text-decoration:none;
+
+border-radius:50px;
+
+font-weight:700;
+
+}
+
+.btn-secondary{
+
+padding:18px 45px;
+
+border:2px solid white;
+
+color:white;
+
+text-decoration:none;
+
+border-radius:50px;
+
+font-weight:600;
+
+}
+
+/* RESORT CARD */
+
+.resort-card{
+
+position:absolute;
+
+right:8%;
+bottom:90px;
+
+width:360px;
+
+background:rgba(255,255,255,.12);
+
+backdrop-filter:blur(18px);
+
+padding:35px;
+
+border-radius:30px;
+
+z-index:5;
+
+color:white;
+
+}
+
+.resort-card h3{
+
+color:#FFD59A;
+
+margin-bottom:15px;
+
+}
+
+/* WATERFALL SECTION */
+
+.waterfall-section{
+
+padding:120px 8%;
+
+background:white;
+
+}
+
+.section-title{
+
+font-family:'Playfair Display',serif;
+
+font-size:4.5rem;
+
+text-align:center;
+
+color:var(--lagoon);
+
+margin-bottom:15px;
+
+}
+
+.section-title span{
+
+color:var(--sand);
+
+}
+
+.section-sub{
+
+max-width:850px;
+
+margin:auto;
+
+text-align:center;
+
+line-height:2;
+
+color:#666;
+
+margin-bottom:80px;
+
+}
+
+.waterfall-grid{
+
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:70px;
+align-items:center;
+
+}
+
+.waterfall-image img{
+
+width:100%;
+height:750px;
+
+object-fit:cover;
+
+border-radius:35px;
+
+}
+
+.waterfall-content h2{
+
+font-family:'Playfair Display',serif;
+
+font-size:3.5rem;
+
+color:var(--lagoon);
+
+margin-bottom:25px;
+
+}
+
+.waterfall-content p{
+
+line-height:2;
+
+color:#555;
+
+margin-bottom:20px;
+
+}
+
+.feature-box{
+
+background:#f2f8fc;
+
+padding:30px;
+
+border-left:5px solid var(--ocean);
+
+border-radius:15px;
+
+margin-top:25px;
+
+}
+
+/* STATS */
+
+.stats{
+
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:25px;
+
+margin-top:80px;
+
+}
+
+.stat{
+
+background:#f7fbfd;
+
+padding:35px;
+
+border-radius:25px;
+
+text-align:center;
+
+box-shadow:0 10px 25px rgba(0,0,0,.05);
+
+}
+
+.stat h3{
+
+font-size:2.5rem;
+
+color:var(--ocean);
+
+margin-bottom:10px;
+
+}
+
+/* RESPONSIVE */
+
+@media(max-width:1000px){
+
+.hero h1{
+font-size:4rem;
+}
+
+.waterfall-grid{
+grid-template-columns:1fr;
+}
+
+.stats{
+grid-template-columns:1fr 1fr;
+}
+
+.resort-card{
+display:none;
+}
+
+nav ul{
+display:none;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+
+<div class="logo">
+🌴 R R Greens
+</div>
+
+<ul>
+
+<li><a href="#bbq">BBQ Pavilion</a></li>
+<li><a href="#menu">Menu</a></li>
+<li><a href="#contact">Contact</a></li>
+
+</ul>
+
+</nav>
+
+<section class="hero">
+
+<div class="bubble b1"></div>
+<div class="bubble b2"></div>
+<div class="bubble b3"></div>
+
+<div class="hero-content">
+
+<div class="tag">
+🌊 Lagoon Resort Dining Experience
+</div>
+
+<h1>
+
+Dive Into
+<span>Luxury Dining</span>
+
+</h1>
+
+<p>
+
+Experience poolside dining, delicious biryanis,
+North Indian delicacies, Chinese specialties,
+refreshing mocktails and unforgettable family moments
+at R R Greens Pool & Restaurant.
+
+</p>
+
+<div class="hero-buttons">
+
+<a href="#menu" class="btn-primary">
+
+Explore Menu
+
+</a>
+
+<a href="tel:09179224771" class="btn-secondary">
+
+Call Now
+
+</a>
+
+</div>
+
+</div>
+
+<div class="resort-card">
+
+<h3>📍 Visit R R Greens</h3>
+
+<p>
+
+NH 12,<br>
+Bhedaghat Main Rd,<br>
+Tewar,<br>
+Madhya Pradesh 483053
+
+</p>
+
+<br>
+
+<p>
+
+📞 09179224771
+
+</p>
+
+</div>
+
+<div class="water-wave"></div>
+
+</section>
+
+<section class="waterfall-section">
+
+<h2 class="section-title">
+
+Stone Waterfall
+<span>Gate</span>
+
+</h2>
+
+<p class="section-sub">
+
+A tropical-inspired destination where luxury dining,
+poolside relaxation and exceptional cuisine come together.
+
+</p>
+
+<div class="waterfall-grid">
+
+<div class="waterfall-image">
+
+<img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=1600&q=80">
+
+</div>
+
+<div class="waterfall-content">
+
+<h2>
+
+Where Flavors Meet The Lagoon
+
+</h2>
+
+<p>
+
+From aromatic biryanis and rich North Indian curries
+to Chinese specialties and refreshing mocktails,
+every dish is crafted to delight.
+
+</p>
+
+<p>
+
+Enjoy family gatherings, celebrations and relaxing
+evenings beside the beautiful poolside ambiance.
+
+</p>
+
+<div class="feature-box">
+
+🍗 Premium Starters<br>
+🍛 Signature Biryani Collection<br>
+🍜 Chinese Favorites<br>
+🍹 Resort Mocktails
+
+</div>
+
+</div>
+
+</div>
+
+<div class="stats">
+
+<div class="stat">
+
+<h3>100+</h3>
+<p>Menu Items</p>
+
+</div>
+
+<div class="stat">
+
+<h3>20+</h3>
+<p>Biryani & Rice</p>
+
+</div>
+
+<div class="stat">
+
+<h3>15+</h3>
+<p>Mocktails</p>
+
+</div>
+
+<div class="stat">
+
+<h3>Poolside</h3>
+<p>Dining Experience</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- PART A2 STARTS HERE -->
+
+<section id="bbq" class="bbq-pavilion">
+
+<div class="pavilion-header">
+
+<h2>
+
+🔥 BBQ
+<span>Pavilion</span>
+
+</h2>
+
+<p>
+
+Experience sizzling starters, tandoori delights and
+chef-special grilled creations served beside the lagoon.
+
+</p>
+
+</div>
+
+<div class="pavilion-grid">
+
+<div class="bbq-card">
+
+<img src="https://images.unsplash.com/photo-1529193591184-b1d58069ecdd?auto=format&fit=crop&w=1600&q=80">
+
+<div class="bbq-content">
+
+<h3>Chicken Tikka</h3>
+
+<p>
+
+Juicy grilled chicken infused with aromatic spices.
+
+</p>
+
+</div>
+
+</div>
+
+<div class="bbq-card">
+
+<img src="https://images.unsplash.com/photo-1603360946369-dc9bb6258143?auto=format&fit=crop&w=1600&q=80">
+
+<div class="bbq-content">
+
+<h3>Chicken Lollipop</h3>
+
+<p>
+
+Crispy and flavorful starter perfect for sharing.
+
+</p>
+
+</div>
+
+</div>
+
+<div class="bbq-card">
+
+<img src="https://images.unsplash.com/photo-1610057099443-fde8c4d50f91?auto=format&fit=crop&w=1600&q=80">
+
+<div class="bbq-content">
+
+<h3>Paneer Tikka</h3>
+
+<p>
+
+Char-grilled paneer cubes with smoky flavors.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="biryani-harbor">
+
+<div class="harbor-left">
+
+<h2>
+
+🍛 Biryani
+<span>Harbor</span>
+
+</h2>
+
+<p>
+
+Sail through a collection of aromatic rice dishes,
+signature biryanis and flavorful pulao specialties.
+
+</p>
+
+<div class="harbor-menu">
+
+<div class="harbor-item">
+🍗 Chicken Biryani
+</div>
+
+<div class="harbor-item">
+🥚 Egg Biryani
+</div>
+
+<div class="harbor-item">
+🥬 Veg Biryani
+</div>
+
+<div class="harbor-item">
+🧀 Paneer Biryani
+</div>
+
+<div class="harbor-item">
+🍚 Jeera Rice
+</div>
+
+<div class="harbor-item">
+🥘 Veg Pulao
+</div>
+
+</div>
+
+</div>
+
+<div class="harbor-right">
+
+<img src="https://images.unsplash.com/photo-1633945274405-b6c8069047b0?auto=format&fit=crop&w=1600&q=80">
+
+</div>
+
+</section>
+
+<section class="waterfront-zone">
+
+<div class="waterfront-content">
+
+<h2>
+
+🍜 Chinese
+<span>Waterfront</span>
+
+</h2>
+
+<p>
+
+Freshly prepared noodles, fried rice and Indo-Chinese
+favorites served with vibrant flavors.
+
+</p>
+
+</div>
+
+<div class="waterfront-grid">
+
+<div class="water-card">
+
+<img src="https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=1600&q=80">
+
+<div class="water-overlay">
+
+<h3>Hakka Noodles</h3>
+
+</div>
+
+</div>
+
+<div class="water-card">
+
+<img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=1600&q=80">
+
+<div class="water-overlay">
+
+<h3>Veg Fried Rice</h3>
+
+</div>
+
+</div>
+
+<div class="water-card">
+
+<img src="https://images.unsplash.com/photo-1515003197210-e0cd71810b5f?auto=format&fit=crop&w=1600&q=80">
+
+<div class="water-overlay">
+
+<h3>Manchurian</h3>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="cabana-section">
+
+<div class="cabana-box">
+
+<h2>
+
+🌅 Sunset
+<span>Cabana Dining</span>
+
+</h2>
+
+<p>
+
+Relax with family and friends while enjoying
+great food, refreshing beverages and a beautiful
+poolside atmosphere.
+
+</p>
+
+<a href="tel:09179224771" class="cabana-btn">
+
+Reserve Your Table
+
+</a>
+
+</div>
+
+</section>
+
+<section class="menu-boardwalk-intro">
+
+<h2>
+
+🌴 Lagoon Menu
+<span>Boardwalk</span>
+
+</h2>
+
+<p>
+
+Explore our complete menu featuring soups,
+starters, biryanis, curries, breads, beverages and more.
+
+</p>
+
+</section>
+
+<style>
+
+/* BBQ PAVILION */
+
+.bbq-pavilion{
+padding:120px 8%;
+background:#f7fbfd;
+}
+
+.pavilion-header{
+text-align:center;
+max-width:850px;
+margin:auto;
+margin-bottom:70px;
+}
+
+.pavilion-header h2{
+font-family:'Playfair Display',serif;
+font-size:5rem;
+color:var(--lagoon);
+}
+
+.pavilion-header span{
+color:var(--sand);
+}
+
+.pavilion-header p{
+margin-top:20px;
+line-height:2;
+}
+
+.pavilion-grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:25px;
+}
+
+.bbq-card{
+background:white;
+border-radius:30px;
+overflow:hidden;
+box-shadow:0 15px 30px rgba(0,0,0,.08);
+}
+
+.bbq-card img{
+width:100%;
+height:350px;
+object-fit:cover;
+}
+
+.bbq-content{
+padding:25px;
+}
+
+.bbq-content h3{
+color:var(--lagoon);
+margin-bottom:10px;
+}
+
+/* BIRYANI */
+
+.biryani-harbor{
+padding:120px 8%;
+background:white;
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:70px;
+align-items:center;
+}
+
+.harbor-left h2{
+font-family:'Playfair Display',serif;
+font-size:5rem;
+color:var(--lagoon);
+}
+
+.harbor-left span{
+color:var(--sand);
+}
+
+.harbor-left p{
+line-height:2;
+margin:25px 0;
+}
+
+.harbor-menu{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:15px;
+}
+
+.harbor-item{
+background:#f3f9fc;
+padding:18px;
+border-radius:15px;
+font-weight:600;
+}
+
+.harbor-right img{
+width:100%;
+height:650px;
+object-fit:cover;
+border-radius:35px;
+}
+
+/* WATERFRONT */
+
+.waterfront-zone{
+padding:120px 8%;
+background:#eef7fb;
+}
+
+.waterfront-content{
+text-align:center;
+margin-bottom:70px;
+}
+
+.waterfront-content h2{
+font-family:'Playfair Display',serif;
+font-size:5rem;
+color:var(--lagoon);
+}
+
+.waterfront-content span{
+color:var(--sand);
+}
+
+.waterfront-grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:25px;
+}
+
+.water-card{
+position:relative;
+height:500px;
+overflow:hidden;
+border-radius:30px;
+}
+
+.water-card img{
+width:100%;
+height:100%;
+object-fit:cover;
+transition:.6s;
+}
+
+.water-card:hover img{
+transform:scale(1.1);
+}
+
+.water-overlay{
+position:absolute;
+left:0;
+right:0;
+bottom:0;
+padding:30px;
+background:linear-gradient(transparent,rgba(0,0,0,.9));
+color:white;
+}
+
+/* CABANA */
+
+.cabana-section{
+padding:140px 8%;
+background:
+linear-gradient(
+rgba(15,76,92,.82),
+rgba(15,76,92,.82)
+),
+url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=2200&q=80');
+
+background-size:cover;
+background-position:center;
+text-align:center;
+}
+
+.cabana-box{
+max-width:900px;
+margin:auto;
+color:white;
+}
+
+.cabana-box h2{
+font-family:'Playfair Display',serif;
+font-size:5rem;
+margin-bottom:25px;
+}
+
+.cabana-box span{
+color:#FFD59A;
+}
+
+.cabana-box p{
+line-height:2;
+margin-bottom:35px;
+}
+
+.cabana-btn{
+display:inline-block;
+padding:18px 45px;
+background:#FFD59A;
+color:#222;
+font-weight:700;
+text-decoration:none;
+border-radius:50px;
+}
+
+/* MENU INTRO */
+
+.menu-boardwalk-intro{
+padding:120px 8%;
+text-align:center;
+background:white;
+}
+
+.menu-boardwalk-intro h2{
+font-family:'Playfair Display',serif;
+font-size:5rem;
+color:var(--lagoon);
+}
+
+.menu-boardwalk-intro span{
+color:var(--sand);
+}
+
+.menu-boardwalk-intro p{
+max-width:850px;
+margin:25px auto 0;
+line-height:2;
+color:#555;
+}
+
+@media(max-width:1000px){
+
+.pavilion-grid,
+.waterfront-grid,
+.biryani-harbor{
+grid-template-columns:1fr;
+}
+
+.harbor-menu{
+grid-template-columns:1fr;
+}
+
+.pavilion-header h2,
+.harbor-left h2,
+.waterfront-content h2,
+.cabana-box h2,
+.menu-boardwalk-intro h2{
+font-size:3.5rem;
+}
+
+}
+
+</style>
+
+<!-- PART B STARTS HERE -->
+
+<section id="menu" class="lagoon-menu-boardwalk">
+
+<div class="menu-header">
+
+<h2>
+
+🌴 Lagoon Menu
+<span>Boardwalk</span>
+
+</h2>
+
+<p>
+
+Explore a wide collection of soups, starters,
+Chinese delicacies, biryanis, curries, breads,
+mocktails and beverages.
+
+</p>
+
+</div>
+
+<div class="menu-grid">
+
+<!-- SOUPS -->
+
+<div class="menu-card">
+
+<h3>🍲 Soups</h3>
+
+<div class="menu-item"><span>Tomato Soup</span><span>₹129</span></div>
+<div class="menu-item"><span>Sweet Corn Soup</span><span>₹139</span></div>
+<div class="menu-item"><span>Hot & Sour Soup</span><span>₹149</span></div>
+<div class="menu-item"><span>Lemon Coriander Soup</span><span>₹149</span></div>
+<div class="menu-item"><span>Veg Manchow Soup</span><span>₹159</span></div>
+
+</div>
+
+<!-- SALADS -->
+
+<div class="menu-card">
+
+<h3>🥗 Salads</h3>
+
+<div class="menu-item"><span>Green Salad</span><span>₹99</span></div>
+<div class="menu-item"><span>Russian Salad</span><span>₹179</span></div>
+
+</div>
+
+<!-- VEG STARTERS -->
+
+<div class="menu-card">
+
+<h3>🥘 Veg Starters</h3>
+
+<div class="menu-item"><span>Paneer Tikka</span><span>₹269</span></div>
+<div class="menu-item"><span>Paneer 65</span><span>₹259</span></div>
+<div class="menu-item"><span>Chilli Paneer</span><span>₹249</span></div>
+<div class="menu-item"><span>Crispy Corn</span><span>₹229</span></div>
+<div class="menu-item"><span>Veg Crispy</span><span>₹219</span></div>
+<div class="menu-item"><span>Spring Roll</span><span>₹199</span></div>
+
+</div>
+
+<!-- NON VEG -->
+
+<div class="menu-card">
+
+<h3>🍗 Non-Veg Starters</h3>
+
+<div class="menu-item"><span>Chicken Tikka</span><span>₹329</span></div>
+<div class="menu-item"><span>Chicken Lollipop</span><span>₹299</span></div>
+<div class="menu-item"><span>Chicken Crispy</span><span>₹319</span></div>
+<div class="menu-item"><span>Chicken Chilli</span><span>₹339</span></div>
+
+</div>
+
+<!-- CHINESE -->
+
+<div class="menu-card">
+
+<h3>🍜 Chinese Waterfront</h3>
+
+<div class="menu-item"><span>Veg Noodles</span><span>₹189</span></div>
+<div class="menu-item"><span>Hakka Noodles</span><span>₹199</span></div>
+<div class="menu-item"><span>Schezwan Noodles</span><span>₹219</span></div>
+<div class="menu-item"><span>Veg Fried Rice</span><span>₹199</span></div>
+<div class="menu-item"><span>Schezwan Fried Rice</span><span>₹219</span></div>
+<div class="menu-item"><span>Veg Manchurian</span><span>₹229</span></div>
+
+</div>
+
+<!-- VEG MAIN COURSE -->
+
+<div class="menu-card">
+
+<h3>🍛 Veg Main Course</h3>
+
+<div class="menu-item"><span>Paneer Butter Masala</span><span>₹289</span></div>
+<div class="menu-item"><span>Kadai Paneer</span><span>₹279</span></div>
+<div class="menu-item"><span>Shahi Paneer</span><span>₹299</span></div>
+<div class="menu-item"><span>Mix Veg</span><span>₹239</span></div>
+<div class="menu-item"><span>Dal Fry</span><span>₹189</span></div>
+<div class="menu-item"><span>Dal Tadka</span><span>₹199</span></div>
+
+</div>
+
+<!-- CHICKEN MAIN -->
+
+<div class="menu-card">
+
+<h3>🍗 Chicken Specials</h3>
+
+<div class="menu-item"><span>Butter Chicken</span><span>₹379</span></div>
+<div class="menu-item"><span>Kadai Chicken</span><span>₹359</span></div>
+<div class="menu-item"><span>Chicken Curry</span><span>₹349</span></div>
+<div class="menu-item"><span>Chicken Masala</span><span>₹369</span></div>
+
+</div>
+
+<!-- BIRYANI -->
+
+<div class="menu-card">
+
+<h3>🍚 Biryani Harbor</h3>
+
+<div class="menu-item"><span>Veg Biryani</span><span>₹249</span></div>
+<div class="menu-item"><span>Paneer Biryani</span><span>₹289</span></div>
+<div class="menu-item"><span>Egg Biryani</span><span>₹299</span></div>
+<div class="menu-item"><span>Chicken Biryani</span><span>₹349</span></div>
+<div class="menu-item"><span>Jeera Rice</span><span>₹179</span></div>
+<div class="menu-item"><span>Veg Pulao</span><span>₹199</span></div>
+
+</div>
+
+<!-- BREADS -->
+
+<div class="menu-card">
+
+<h3>🫓 Indian Breads</h3>
+
+<div class="menu-item"><span>Tandoori Roti</span><span>₹20</span></div>
+<div class="menu-item"><span>Butter Roti</span><span>₹25</span></div>
+<div class="menu-item"><span>Plain Naan</span><span>₹55</span></div>
+<div class="menu-item"><span>Butter Naan</span><span>₹65</span></div>
+<div class="menu-item"><span>Garlic Naan</span><span>₹85</span></div>
+<div class="menu-item"><span>Laccha Paratha</span><span>₹75</span></div>
+
+</div>
+
+<!-- MOCKTAILS -->
+
+<div class="menu-card">
+
+<h3>🍹 Lagoon Mocktails</h3>
+
+<div class="menu-item"><span>Virgin Mojito</span><span>₹149</span></div>
+<div class="menu-item"><span>Blue Lagoon</span><span>₹179</span></div>
+<div class="menu-item"><span>Fruit Punch</span><span>₹189</span></div>
+<div class="menu-item"><span>Fresh Lime Soda</span><span>₹99</span></div>
+
+</div>
+
+<!-- BEVERAGES -->
+
+<div class="menu-card">
+
+<h3>🥤 Beverages</h3>
+
+<div class="menu-item"><span>Cold Coffee</span><span>₹149</span></div>
+<div class="menu-item"><span>Soft Drinks</span><span>₹60</span></div>
+<div class="menu-item"><span>Mineral Water</span><span>₹30</span></div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="food-gallery">
+
+<h2>
+
+🌊 Resort Food
+<span>Gallery</span>
+
+</h2>
+
+<div class="gallery-grid">
+
+<img src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=1600&q=80">
+
+<img src="https://images.unsplash.com/photo-1633945274405-b6c8069047b0?auto=format&fit=crop&w=1600&q=80">
+
+<img src="https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=1600&q=80">
+
+<img src="https://images.unsplash.com/photo-1610057099443-fde8c4d50f91?auto=format&fit=crop&w=1600&q=80">
+
+</div>
+
+</section>
+
+<section id="contact" class="reservation-lounge">
+
+<div class="reservation-card">
+
+<h2>
+
+🌴 Visit R R Greens
+
+</h2>
+
+<p>
+
+NH 12,<br>
+Bhedaghat Main Rd,<br>
+Tewar,<br>
+Madhya Pradesh 483053
+
+</p>
+
+<br>
+
+<p>
+
+📞 09179224771
+
+</p>
+
+<a href="tel:09179224771" class="reserve-btn">
+
+Reserve Your Table
+
+</a>
+
+</div>
+
+</section>
+
+<footer>
+
+<h2>R R GREENS</h2>
+
+<p>
+
+Poolside Dining • Family Restaurant • Biryani • Chinese • Mocktails
+
+</p>
+
+</footer>
+
+<a href="tel:09179224771" class="floating-call">
+
+🌴
+
+</a>
+
+<style>
+
+.lagoon-menu-boardwalk{
+padding:120px 8%;
+background:#f5fbff;
+}
+
+.menu-header{
+text-align:center;
+margin-bottom:70px;
+}
+
+.menu-header h2{
+font-family:'Playfair Display',serif;
+font-size:5rem;
+color:var(--lagoon);
+}
+
+.menu-header span{
+color:var(--sand);
+}
+
+.menu-header p{
+max-width:850px;
+margin:auto;
+line-height:2;
+}
+
+.menu-grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:25px;
+}
+
+.menu-card{
+background:white;
+padding:30px;
+border-radius:25px;
+box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+.menu-card h3{
+color:var(--lagoon);
+margin-bottom:20px;
+}
+
+.menu-item{
+display:flex;
+justify-content:space-between;
+padding:12px 0;
+border-bottom:1px dashed #ddd;
+}
+
+.food-gallery{
+padding:120px 8%;
+background:white;
+text-align:center;
+}
+
+.food-gallery h2{
+font-family:'Playfair Display',serif;
+font-size:5rem;
+color:var(--lagoon);
+margin-bottom:60px;
+}
+
+.food-gallery span{
+color:var(--sand);
+}
+
+.gallery-grid{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:25px;
+}
+
+.gallery-grid img{
+width:100%;
+height:320px;
+object-fit:cover;
+border-radius:25px;
+}
+
+.reservation-lounge{
+padding:120px 8%;
+background:#eef7fb;
+}
+
+.reservation-card{
+background:white;
+padding:70px;
+border-radius:35px;
+text-align:center;
+box-shadow:0 10px 40px rgba(0,0,0,.08);
+}
+
+.reservation-card h2{
+font-family:'Playfair Display',serif;
+font-size:4rem;
+color:var(--lagoon);
+margin-bottom:20px;
+}
+
+.reserve-btn{
+display:inline-block;
+margin-top:30px;
+padding:18px 45px;
+background:var(--lagoon);
+color:white;
+text-decoration:none;
+border-radius:50px;
+font-weight:700;
+}
+
+footer{
+background:#0A2230;
+padding:60px;
+text-align:center;
+color:white;
+}
+
+footer h2{
+font-family:'Playfair Display',serif;
+font-size:3rem;
+margin-bottom:10px;
+}
+
+.floating-call{
+position:fixed;
+right:25px;
+bottom:25px;
+width:75px;
+height:75px;
+border-radius:50%;
+background:var(--lagoon);
+display:flex;
+justify-content:center;
+align-items:center;
+font-size:30px;
+text-decoration:none;
+z-index:9999;
+}
+
+@media(max-width:1000px){
+
+.menu-grid,
+.gallery-grid{
+grid-template-columns:1fr;
+}
+
+.menu-header h2,
+.food-gallery h2,
+.reservation-card h2{
+font-size:3rem;
+}
+
+}
+
+</style>
+
+</body>
+</html>
